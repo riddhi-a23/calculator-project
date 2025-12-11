@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="calculator">
+            <form>
+                <div class="display">
+                    <input type="text" name="display">
+                </div>
+                <div>
+                    <input type="button" value="CE" class="operator" onclick="clearEntry()">
+                    <input type="button" value="C" class="operator" onclick="clearDisplay()">
+                    <input type="button" value="DE" class="operator" onclick="deleteLast()">
+                    <input type="button" value="/" class="operator" onclick="appendOperator('/')">
+                </div>
+                <div>
+                    <input type="button" value="7" class="operand" onclick="appendNumber('7')">
+                    <input type="button" value="8" class="operand" onclick="appendNumber('8')">
+                    <input type="button" value="9" class="operand" onclick="appendNumber('9')">
+                    <input type="button" value="*" class="operator" onclick="appendOperator('*')">
+                </div>
+                <div>
+                    <input type="button" value="4" class="operand" onclick="appendNumber('4')">
+                    <input type="button" value="5" class="operand" onclick="appendNumber('5')">
+                    <input type="button" value="6" class="operand" onclick="appendNumber('6')">
+                    <input type="button" value="-" class="operator" onclick="appendOperator('-')">
+                </div>
+                <div>
+                    <input type="button" value="1" class="operand" onclick="appendNumber('1')">
+                    <input type="button" value="2" class="operand" onclick="appendNumber('2')">
+                    <input type="button" value="3" class="operand" onclick="appendNumber('3')">
+                    <input type="button" value="+" class="operator" onclick="appendOperator('+')">
+                </div>
+                <div>
+                    <input type="button" value="00" class="operand" onclick="appendNumber('00')">
+                    <input type="button" value="0" class="operand" onclick="appendNumber('0')">
+                    <input type="button" value="." class="operand" onclick="appendNumber('.')">
+                    <input type="button" value="=" onclick="calculate()" class="equal">
+                </div>
+
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
